@@ -1,0 +1,33 @@
+{
+  "week": "2026_Week_50",
+  "label": "Week 50, 2026",
+  "recipes": [
+    {
+      "id": "2026_Week_50/indonesian-stew-with-spicy-sticky-tofu",
+      "title": "Indonesian stew with spicy sticky tofu",
+      "time": "35 min active · ~66 min realistic (incl. prep)",
+      "servings": 4,
+      "kcal": 355,
+      "page": "weeks/2026_Week_50/indonesian-stew-with-spicy-sticky-tofu.html",
+      "pdf": "weeks/2026_Week_50/indonesian-stew-with-spicy-sticky-tofu.pdf"
+    },
+    {
+      "id": "2026_Week_50/creamy-fusilli-with-green-cabbage-oyster-mushroom-crisps-and",
+      "title": "Creamy fusilli with green cabbage, oyster mushroom crisps and vegan Parmesan",
+      "time": "30 min active · ~47 min realistic (incl. prep)",
+      "servings": 4,
+      "kcal": 315,
+      "page": "weeks/2026_Week_50/creamy-fusilli-with-green-cabbage-oyster-mushroom-crisps-and.html",
+      "pdf": "weeks/2026_Week_50/creamy-fusilli-with-green-cabbage-oyster-mushroom-crisps-and.pdf"
+    },
+    {
+      "id": "2026_Week_50/pan-fried-gnocchi-in-tomato-sauce-with-green-cabbage-vegan-p",
+      "title": "Pan-fried gnocchi in tomato sauce with green cabbage, vegan Parmesan and a beetroot and fennel salad",
+      "time": "25 min active · ~55 min realistic (incl. prep)",
+      "servings": 4,
+      "kcal": 731,
+      "page": "weeks/2026_Week_50/pan-fried-gnocchi-in-tomato-sauce-with-green-cabbage-vegan-p.html",
+      "pdf": "weeks/2026_Week_50/pan-fried-gnocchi-in-tomato-sauce-with-green-cabbage-vegan-p.pdf"
+    }
+  ]
+}
